@@ -1,7 +1,7 @@
 # GAME_PROGRAM-EX--1
 
-### Name: Ashqar Ahamed S T
-### Reg No.: 212224240018
+### Name:Yashwanth asv
+### Reg No.: 212224230309
 
 # Aim:
 To implement and demonstrate various material effects in Unreal Engine, including emissive, roughness, and metallic properties, using the Material Editor.
